@@ -32,3 +32,24 @@ node_modules/
 dist/
 .vite/
 .cache/
+
+# Local MySQL content credentials
+data/hf-content-db.json
+.env
+.env.*
+!.env.example
+data/*.pem
+data/*-wal
+data/*-shm
+data/*-journal
+hf-*-backup-*/
+*.backup-*
+*.bak-*
+*.before-*.bak
+*.backup-rsa-*
+*.sqlite-wal
+*.sqlite-shm
+hf-backend-*.log
+
+.env.demo
+data/hf-content-mysql-public-key.pem

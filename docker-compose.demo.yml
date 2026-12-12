@@ -1,0 +1,19 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${HF_DEMO_MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: human_firewall_db
+    ports:
+      - "127.0.0.1:3308:3306"
+    volumes:
+      - hf_doctor_mysql:/var/lib/mysql
+      - ./database/human_firewall_demo.sql:/docker-entrypoint-initdb.d/01-human-firewall.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_ROOT_PASSWORD mysqladmin ping -h 127.0.0.1 -u root --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+volumes:
+  hf_doctor_mysql:

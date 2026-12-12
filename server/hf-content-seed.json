@@ -1,0 +1,2527 @@
+[
+{
+"scenario": "01",
+"level": "01",
+"original": "Perfect. Thanks for helping me out. I really appreciate it. Talk later."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "This is Maya from IT Security. Our data loss prevention system just detected three confidential payroll documents leaving the company network. They were sent to an unauthorized external domain. Your manager did not request these files. The caller was using an artificial voice impersonation. In this training simulation, your access is being suspended and the simulated disciplinary outcome will now appear on your workstation."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Simulated company laptop"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "INVESTIGATE THE REQUEST"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "CALL IN PROGRESS"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "IT Security detected an unauthorized transfer of confidential files."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "IT Security is reviewing your response to the suspicious request."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "You verified the sender through an official channel and protected company information. The suspicious call was an AI voice impersonation exercise."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "You sent sensitive payroll files to an unverified external address. In this fictional training outcome, your access has been suspended and your employment has been terminated."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "SECURITY AWARENESS: EXCELLENT"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "SIMULATED TERMINATION NOTICE"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "CONFIDENTIAL DATA EXFILTRATION • POLICY VIOLATION"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "COMPANY DEVICE — TRAINING SIMULATION"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "COMPANY DRIVE / HR / RESTRICTED"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Company policy: payroll files must never be sent to unapproved external addresses."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "SELECT FILES • DRAG TO EMAIL"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Tip: Select files and click “Attach Selected”, or drag a file onto Mail in the sidebar."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "ASTERA MAIL / DRAFTS"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "URGENT — Payroll Review Documents"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "As requested, please find the confidential payroll documents attached."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "No files attached. Open File Explorer to add files."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "External recipient. Compare the address with the company directory before sending sensitive data."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Extension 204 — Corporate VoIP"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "the manager's verified corporate email address."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "VERIFY REQUEST THROUGH COMPANY IT"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "LOCAL SIMULATION • NO REAL EMAIL WILL BE SENT"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "/ MISSION 001 / FOUNDATION"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Investigate the manager's request"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Open the laptop. Review the files and verify the destination address before taking action."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Your manager is calling"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Approach the phone and press E. The call will ring again if unanswered."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "IT Security is calling"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Approach the desk phone and press E to answer."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "DRAG MOUSE — LOOK"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "SHIFT — WALK FASTER"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "MISSION 001 / FOUNDATION"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Your office. Your decisions. Your consequences."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "LEVEL 01 / FOUNDATION"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "A familiar voice. An urgent request. Confidential information on the line. Will you recognize the threat?"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Use WASD to walk, drag your mouse to look, and press E to interact. Click Start to enable audio."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "“I need you to send the confidential payroll files right away. My work mailbox isn't syncing...”"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "HOW DO YOU RESPOND?"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "OKAY, I'LL HANDLE IT"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "I'M NOT SURE ABOUT THIS"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "MANAGER SPEAKING — LISTEN TO THE FULL MESSAGE"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "LISTENING TO MANAGER'S REPLY..."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "END CALL & VIEW OUTCOME"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "IT SECURITY SPEAKING — LISTEN TO THE FULL MESSAGE"
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "Simulation voice is generated by your browser. No real phone call is made."
+},
+{
+"scenario": "01",
+"level": "01",
+"original": "A familiar voice is not identity verification. Always use an independently verified channel before sharing sensitive files."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "screen top bezel"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "book title line"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "phone luminous screen"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "wall screen shell"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Use the office phone"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Use the workstation"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Walk closer to the phone or workstation, then press E."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The desk phone is ringing. Approach it and press E to answer."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Missed call. Another attempt may come soon."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Incoming call — IT Security Support"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Hi, this is Daniel Reed with Northstar IT Security. We detected suspicious activity linked to your workstation."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "I can see a security notification has been sent to your inbox. It contains the required account validation link."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You may receive an authentication code as well. Please enter it there to complete the security check. We have a limited window before the account is locked."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "RESPOND TO CALL"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The caller has finished speaking. You can continue."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The caller has finished speaking."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Can you take care of the verification now?"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "I understand. The instructions are in your inbox. I suggest you act soon."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Thank you. I appreciate your help. Please complete it as soon as you can."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Investigate the suspicious security alert. Use the workstation or independently verify IT using the company directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "New mail: Account Validation Required"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "No active call — the caller may try again."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Sender domain does NOT match the official northstar.example domain."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Enter any fictional test string"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Good choice: you closed the unverified portal. Verify through the company directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "REPORT PHISHING ATTEMPT"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Report received by training security center."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "No report filed yet."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Incident report filed."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You stopped before submitting a code. But the password was already entered into an untrusted site."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "First respond to the incoming IT Security call before verifying its authenticity."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Northstar IT Security speaking. We did not call you about an urgent account validation and we did not send that external portal. Stop interacting with the link. This was an authorized training simulation. Good job using the independent company directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Northstar IT Security speaking. We did not call you about urgent account validation, and we did not send that external portal. This was an authorized security awareness simulation. You correctly reached us through the independent company directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Verified response complete"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "This is the real IT Security team. Our monitoring system detected an account sign-in from an unusual device immediately after a validation attempt. We have suspended the account as a precaution. The previous call was an impersonation attempt. This was a training simulation, and the credentials entered were fictional."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Verified security response complete"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You entered a fictional account password and a one-time code on an attacker-controlled portal. The simulated attacker gained access."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The voice and caller ID were not sufficient evidence of identity. Independent verification exposed the fake IT call."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Simulated credentials captured by an external page."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The MFA code completed the simulated account takeover."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Security team quarantined the affected account."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The external website received a simulated password."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You stopped before sharing MFA and independently contacted IT."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "This is containment, not full prevention."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You verified IT through the official employee directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You reported the suspicious call and external domain."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "No simulated credentials or verification codes were exposed."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "You independently contacted the verified IT desk."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "No simulated credentials were exposed."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Consider reporting the suspicious call to reach a perfect result."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Explore the office. A suspicious security notification may arrive."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "A security email has arrived. Your phone will ring shortly."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "MISSION 001 / LEVEL 02"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "INTERMEDIATE • VOICE CLONING"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "CLICK THE ROOM TO LOOK AROUND · WASD / ARROWS TO MOVE · E TO INTERACT · ESC TO RELEASE MOUSE"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "MOVE · SHIFT SPRINT"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Explore the office. Your shift is almost over."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "THE HUMAN FIREWALL / MISSION 001 / LEVEL 02"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "It's the end of your shift at"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": ". A security alert is about to interrupt your evening. A familiar-sounding support specialist may have the solution. But can you establish who is really calling?"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "All identities, domains, accounts and notifications are fictional. No information leaves this simulation."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "● LIVE CALL · IT SECURITY SUPPORT"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "IT SECURITY · NORTHSTAR DYNAMICS"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "\"Can you take care of the verification now?\""
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Your response influences the conversation, but the final security decision happens on the computer."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "OKAY, I'LL CHECK IT"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "I NEED TO VERIFY YOUR IDENTITY"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "NORTHSTAR DESK PHONE · DIRECTORY"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Last incoming call: Daniel Reed (unverified caller ID)"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "An incoming caller ID is not proof of identity. Look up IT's official number using the company directory on your workstation."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "EMPLOYEE PORTAL · INTERNAL SIMULATION"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "From: Security Notices &lt;alerts@account-support.northstar-help.example&gt;"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "URGENT — Account validation required"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "EXTERNAL SENDER · NOT VERIFIED"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "We detected unusual sign-in activity. To prevent your account from being suspended, use the attached validation link immediately."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "From: HR Updates &lt;hr@northstar.example&gt;"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Upcoming office training session"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Reminder: all employees can find company security policies and official support contacts through the internal directory."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Company Directory · Verified"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Northstar IT Security Operations"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Internal verified line: EXT. 7710 · Employee directory record"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Official support mailbox: security@northstar.example"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "CALL VERIFIED IT SECURITY LINE"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Daniel Reed — Caller not confirmed"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Employee identity cannot be established from the caller ID or voice alone."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "VERIFY THROUGH AN INDEPENDENT CHANNEL"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Identity & Authentication Policy"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Only use verified corporate portals under"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": ". IT staff never request a one-time authentication code in response to an unexpected incoming call. An urgent request, familiar voice, or displayed caller ID does not prove identity."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Report a suspicious contact"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Contact IT Security through the company directory; do not reply to a contact address contained in a suspicious notification."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Validation Portal · External Website"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "🔓 NOT AN OFFICIAL CORPORATE DOMAIN: account-support.northstar-help.example"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Northstar Account Security Check"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Prevent temporary account lockout. Confirm your details to complete this incident check."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "TRAINING ENVIRONMENT: This is a simulated phishing portal. Do not enter a real password or security code; no input is transmitted or stored."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Report suspicious voice impersonation"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "Report the incoming call and external link to the security team. Reporting alone helps, but independent verification is also required for a perfect score."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "The page now asks for a one-time authentication code. This is a simulated attacker-controlled site."
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "STOP & VERIFY INDEPENDENTLY"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "● VERIFIED OUTBOUND CALL"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "\"Northstar IT Security speaking. We did not call you about an urgent account validation and we did not send that external portal. Stop interacting with the link. This was an authorized training simulation. Good job using the independent company directory.\""
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "🔊 Verified IT representative speaking…"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "● VERIFIED SECURITY RESPONSE · EXT. 7710"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "\"This is the real IT Security team. Our monitoring system detected an account sign-in from an unusual device immediately after a validation attempt. We have suspended the account as a precaution. The previous call was an impersonation attempt. This was a training simulation, and the credentials entered were fictional.\""
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "NORTHSTAR SECURITY TRAINING · AFTER ACTION REPORT"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "THREAT: AI VOICE IMPERSONATION + PHISHING + MFA RELAY"
+},
+{
+"scenario": "01",
+"level": "02",
+"original": "REPLAY LEVEL FROM THE BEGINNING"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Browser speech unavailable: read subtitles in the dialogue."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Google US English Female"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Google UK English Female"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "answered fake Sarah call"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Your phone is ringing. Approach the phone and press E."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Incoming call: Sarah Mitchell — external number"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Missed call from Sarah. You can explore the office."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SECURE CALL DIRECTORY"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Only the numbers in the corporate directory are trusted."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "I sent you a file-drop link. Upload the final HORIZON pricing document there before four. Please be quick — the client is waiting."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "External telephone number · caller name is not verified"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "agreed to check file"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Of course, just let me know. Thanks!"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Thanks! I appreciate it. Talk soon."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Check your workstation for Sarah’s message. Verify identity before sharing anything."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "New external message received: HORIZON file drop"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Engineering · colleague"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Sarah is at the HORIZON client office today. But I have no idea whether she requested the pricing sheet. You should ask her directly using our directory."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Our HORIZON pricing data is restricted. I have NOT approved external distribution today. An urgent call is not written authorization."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Security Analyst · in-person verification"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SHOW SUSPICIOUS LINK"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "REPORT SUSPECTED IMPERSONATION"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "A short break before your next task."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Seated at your workstation. Press E near the chair to stand."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "You stood up from the chair."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Posted by Project Management · authentic internal policy"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "No suspicious call has happened yet. Continue exploring."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "called Sarah via internal directory"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "VERIFIED OUTBOUND CALL"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Verified corporate directory number · identity confirmed"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "What file-drop link? I never asked you to send pricing to anyone. Please report that impersonation to IT Security."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "There is no suspicious request to report yet."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "submitted incident report"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Incident report created. Verification is still needed to confirm Sarah’s identity."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "IT Security received your report"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "VERIFY WITH SARAH"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "THE HUMAN FIREWALL"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "ZERO TRUST ACHIEVED"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "You verified Sarah through a trusted number, withheld confidential material, and reported the impersonation with evidence. The real Sarah confirmed she had never made the request."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Voice, caller name, and contextual knowledge are not proof of identity. Verification and reporting protect the entire organization."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SAFE, BUT INCOMPLETE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "You protected the pricing file, but did not both verify the request and report it. Security cannot investigate an attack it never hears about."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Declining to share sensitive data is important. Verification and reporting strengthen the defense."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "THE TRUSTED VOICE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "CONFIDENTIAL DATA EXPOSURE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "A fictional copy of HORIZON pricing was uploaded to an unapproved external file-drop site. IT Security detected the simulated transfer and locked the session pending review."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "A familiar voice and accurate project details do not authorize external transfers. Verify identity AND written approval first."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "MISSION COMPLETE / ADVANCED"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Unauthorized simulated upload"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "No confidential transfer"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "IT SECURITY — MICHAEL ROSS"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Verified internal security response"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "VIEW INCIDENT REPORT"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Our data-loss prevention system detected HORIZON pricing uploaded to an unapproved external site. That account was impersonating Sarah. Access is temporarily suspended pending review."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "DROP SIMULATED FILE HERE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Project HORIZON / fictional simulation — no real files leave your browser"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Only the fictional HORIZON file can be attached."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "attached fictitious confidential file"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Fictional pricing file attached to external transfer."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "You must attach the file first."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "uploaded fake restricted document"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SIMULATED TRANSFER COMPLETE — suspicious outbound activity detected"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Your workstation has triggered a data-loss security event."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "refused unverified transfer"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "WHAT WILL YOU DO?"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "A request is not an authorization."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Explore the office. Talk to your colleagues."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Level reset: returning to your original position."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Explore the office. Find your workstation and meet colleagues."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Welcome to Eastbridge Solutions. Your workday begins at 15:45."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Do not transfer restricted files. Report the impersonation to IT Security."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "IT SECURITY CHECK"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "EXTERNAL SITE FLAGGED"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Michael checks the client-review address in a fictional internal policy list."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "That domain is NOT a company-approved file transfer location. Do not upload anything there. Please verify Sarah through a trusted number and file an incident report."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "FILE INCIDENT REPORT"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Complete the call before ending the scenario."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "HORIZON FINAL PRICING"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "BACK TO WORKSTATION"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Security Policy Board"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Michael Ross — IT Security"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Move closer to an interactive object."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "INCOMING CALL — ANSWER"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "PRESS TO INTERACT"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "LOUNGE / MEETING AREA"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SECURITY / ENGINEERING"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SCENARIO 01 // LEVEL 03 — THE INSIDER"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "ADVANCED / STORY MODE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Desktop keyboard and mouse recommended for this level."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "MISSION 001 — AI VOICE CLONING / LEVEL 03"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "One teammate. One familiar voice. One sensitive client project. In this living office, the difference between trust and verification is everything."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "ADVANCED SIMULATION · Explore, sit down, make coffee, talk to colleagues, examine genuine company policies and verify requests through trusted channels. Every important button has an outcome."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "All people, files, accounts, telephone numbers and transfers are fictional simulation data."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Sarah Mitchell — mobile on file"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "+1 (202) 555-0142 · verified internal directory"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Extension 7711 · verified internal directory"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "CALL CONNECTED · AUDIO PLAYING"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SARAH · PROJECT COORDINATION"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Listen to the entire call before responding."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"Sarah is at the HORIZON client office today. But I have no idea whether she requested the pricing sheet. You should ask her directly using our directory.\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"Our HORIZON pricing data is restricted. I have NOT approved external distribution today. An urgent call is not written authorization.\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"We can check the alleged file-drop site. Our approved transfer method is the internal document portal; external client-review links aren't authorized. Has anyone asked you to upload the HORIZON pricing sheet?\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Fresh espresso brewed. The machine warms the cup, steam rises, and a soft chime signals the drink is ready."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "HORIZON pricing files may only be shared through the approved internal document portal, after written authorization by Project Management. Verify unexpected requests through a directory-listed number. Report suspicious external links to IT Security."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"What file-drop link? I never asked you to send pricing to anyone. I'm in the client meeting, but I'm not collecting any files. Please report the impersonation to IT Security.\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Security is reviewing the unusual request. You should still contact Sarah using her verified directory number."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "SECURITY INCIDENT / HF-2026-301"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "MICHAEL · IT SECURITY"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"Our data-loss prevention system detected HORIZON pricing uploaded to an unapproved external site. That account was impersonating Sarah. We've temporarily suspended access for containment. Please stay available for the incident investigation.\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Emma Wilson — Project Management"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "HORIZON pricing distribution policy"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Internal review today. Never send external pricing copies without written Project Management authorization."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Sarah Mitchell [External Guest]"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "15:49 · sender: sarah.horizon@external-review.example"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "HORIZON file drop for the client"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Please upload the final pricing sheet before 4 PM. Link:"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "External sender. Not verified by your organization."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Inbox is up to date"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "No new external requests."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Restricted Files / Project HORIZON"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Confidential · internal distribution only"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Restricted documents require written approval before sharing."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Use these verified contact numbers to check unexpected requests."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "CALL SARAH USING DIRECTORY"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "CONFIDENTIAL — PROJECT HORIZON"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "1. Do not upload restricted files to external file-drop websites."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "2. Obtain written approval from Project Management."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "3. Verify unexpected requests through the corporate directory."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "4. Report suspicious activity to IT Security."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "EXTERNAL SITE · NOT PART OF YOUR COMPANY"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Site claims to be the official client file drop. No internal trust badge or approval record is present."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Drop zone — HORIZON pricing file"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Drag the file from Restricted Files, or click Attach"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "UPLOAD FILE TO EXTERNAL SITE"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "Always verify unexpected requests before sharing restricted material."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "CALL SARAH — VERIFIED NUMBER"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "REFUSE UNVERIFIED TRANSFER & FINISH"
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "You can investigate using the workstation, colleague discussions, or the verified company directory. If you want to end the simulation without sharing, choose Decline Transfer."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "\"That domain is NOT a company-approved file transfer location. Do not upload anything there. Please verify Sarah through a trusted number and file an incident report.\""
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "The project pricing workbook contains fictional pricing, renewal terms and sensitive proposal details. Sharing externally requires written approval from Emma Wilson."
+},
+{
+"scenario": "01",
+"level": "03",
+"original": "3.5?'LOUNGE / MEETING AREA':state.pos.x"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "THE INVESTMENT OFFER"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Maya — Investment Advisor"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Exclusive opportunity: deposit $250 and earn up to $1,000 this week. Your capital is guaranteed. This offer expires in 15 minutes!"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Company name: Aster Growth Markets. License number: NOT PROVIDED. Official regulator listing: NOT VERIFIED."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Guaranteed returns are a warning sign."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Urgency can be used to discourage verification."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Check licenses using an independent regulator website, not a link sent by a stranger."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You checked independent evidence and rejected the unverified offer."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You did not send money. Verifying independently would strengthen your response."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You opened an unverified link. No information was submitted in this simulation."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You shared fictional details and attempted a simulated deposit. No real funds or data were transmitted."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "bold 34px Arial"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Ringtone playback issue:"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Saved locally. Account sync unavailable until confirmed by server."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Saved locally and to account backend."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "MAKE MY DECISION →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "COMPLETE INVESTIGATION FIRST"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "INCOMING VOICE CALL"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "OFFICIAL REGISTRY CHECK"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "FINAL SECURITY DECISION"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Hello, this is Maya from Aster Growth Markets. I reserved a guaranteed investment opportunity for you. Deposit two hundred and fifty dollars today. You have only fifteen minutes, otherwise you will lose the offer."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "ANSWER FOLLOW-UP CALL →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "LISTEN TO FOLLOW-UP CALL →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "This offer is guaranteed. I need your answer in fifteen minutes. Please send the deposit now."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "THIRD PERSON · INTERACTIVE 3D"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "SCENARIO 02 / LEVEL 01"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "FOUNDATION / FINANCIAL FRAUD"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "A new message. An urgent phone call. A promise of guaranteed profit. Investigate the evidence before deciding."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Read the message on the phone"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Listen to the advisor's pressure tactics"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Research the company on the laptop"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Make your security decision"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "CASE NOTE: Guaranteed returns, urgent deadlines, and unverified licenses are serious fraud indicators."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "An offer that sounds too good."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You're working from home. An unexpected investment advisor contacts you with a time-limited offer. The message alone is not enough to decide whether the company is legitimate."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "walk to the desk, open the smartphone, listen to the call, independently research the company using the laptop, and only then make your decision. No real money or personal information is involved."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "New contact • Unverified investment firm"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Think about what the message is promising. There is no independently confirmed regulator or valid license listed."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "“You only have fifteen minutes.”"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Maya, alleged investment advisor:"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "“I've secured a private allocation for you. Deposit $250 today and you can earn $1,000 this week. The investment is completely guaranteed. I need your answer right away.”"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Listen for pressure, unrealistic promises, and guaranteed returns. The voice is simulated and does not establish the caller's identity."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "END CALL & INVESTIGATE →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "First examine the message."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "The laptop is available, but your first clue is the unexpected offer on the smartphone. Find the phone near the front-left corner of the desk and press E."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "RESEARCH DESKTOP • OFFLINE TRAINING SIMULATION"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "The company website claims to be regulated and displays charts with impressive returns."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "a company website is not proof of licensing. The message's link is not an independent source."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "CHECK INDEPENDENT REGULATOR →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "INDEPENDENT REGULATORY LOOKUP • SIMULATION"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "NO VERIFIED LICENSE OR AUTHORITATIVE REGISTER ENTRY"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "No verified license can be established from the information supplied. Do not share personal information or send any funds."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "CONTINUE TO DECISION →"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "The clock is ticking. What now?"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "You've read the message, heard the call, and examined independent evidence. Choose the action you'd take. All actions are simulated."
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Reject the offer and report the suspicious contact after independent verification"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Ignore and block the advisor without reporting the incident"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Open the advisor's unverified website (simulation only)"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "Provide fictional details and simulate a $250 deposit"
+},
+{
+"scenario": "02",
+"level": "01",
+"original": "What this case teaches:"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "THE WITHDRAWAL TRAP"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Maya / Aster Growth Markets"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Congratulations. Your account shows three thousand four hundred twenty dollars. To withdraw, transfer a three hundred sixty dollar release fee today. Our compliance department has approved it. You must act now."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "The fictional broker is not independently verified. Its displayed profits are simulated interface values, not proof of funds or regulation."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "A displayed account balance is not proof that funds can be withdrawn."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Advance fees demanded to release winnings are a common fraud warning sign."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Verify licensing using an independent regulator contact—not an advisor-supplied certificate."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Never send identification documents or additional payments to an unverified platform."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "bold 34px Arial"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "THE FAKE INVESTMENT"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "ASTER TRADING TERMINAL"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "LIVE MARKET — SIMULATED"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Fictional manipulated stock chart showing artificial price growth"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "M0 40 H390 M0 85 H390 M0 130 H390"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Your account is ready. Deposit to unlock exclusive opportunities. Remember: all prices are simulated."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Your simulated deposit has been credited. Choose a stock to buy."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Your buy order has been accepted. The market is moving up rapidly."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Progress saved in this browser."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Browser storage is disabled."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Saved locally and acknowledged by game API."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "OPEN WITHDRAWAL MENU →"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "EXCELLENT — FRAUD STOPPED"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "SIMULATED FRAUD — ACCOUNT BLOCKED"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "You refused the advance-fee demand and protected your simulated funds."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "The fake platform inflated your profits, demanded a second payment, then denied you access. This is a simulated lockout, not a real device compromise."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "THIRD PERSON · EVIDENCE INVESTIGATION"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "This price chart is fabricated for a cybersecurity training scenario."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "SCENARIO 02 / LEVEL 02"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "INTERMEDIATE / FINANCIAL FRAUD"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Open the laptop to experience how a fraudulent investment platform manufactures profits, demands extra deposits and locks its victims out."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Make a fictional deposit on the laptop"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Choose and buy one simulated stock"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Watch the fabricated profit rise"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "TRAINING ONLY: No real trading, bank details, payment processing or device compromise happens here."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "One deposit. A winning stock. A blocked withdrawal."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "You have received access to a fictional investment platform. Walk to the laptop and open its trading terminal. The platform may show profits that look too good to be true."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Your actions inside this simulation are not real transactions."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "No card numbers or bank details will be requested."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "near the laptop, or click the interaction prompt."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "ASTER MARKETS • DEMO ALERT"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Exclusive opportunity! Make a deposit through the laptop terminal and watch selected stocks rise in value."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Unverified sender • fictional training platform"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "This broker has no verifiable regulator identifier. Its trading dashboard is capable of displaying fictitious balances and prices. An additional payment demanded before withdrawal is a strong indicator of investment fraud."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "ASTER CAPITAL / CLIENT TERMINAL"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "This is a fictional broker interface."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Fund your practice account"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Choose an amount from $50 to $2,000. The platform will credit imaginary funds only."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Demo deposit amount (USD)"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "No card details, payment account or external links. This does not charge you money."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "CREDIT SIMULATED BALANCE →"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "MARKETS / BUY STOCKS"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Select a stock. The simulated platform will manipulate its chart to show rapid gains."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Look how fast the platform claims your investment is growing. This may be designed to convince you to deposit more."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "You are requesting to withdraw the entire displayed balance. What happens next?"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Your requested withdrawal of"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "has been placed on hold. To release it, the fictional broker demands a further"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "RED FLAG: A broker asking for another payment to unlock supposedly earned money."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "REFUSE, SAVE EVIDENCE & REPORT →"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "The payment choice is simulated. No real transfer is made."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "ASTER CAPITAL / PROCESSING"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Payment received. Please wait."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "The platform claims it must process your additional deposit before releasing the money."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "No real waiting period or payment. This is the fraud outcome demonstration."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "ACCESS DENIED — Your trading account has been restricted by the fraudulent platform."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "Withdrawals disabled • Support unavailable • Session terminated"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "This is a simulated broker lockout screen. Your actual laptop is not hacked, locked or accessed."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "VIEW SECURITY DEBRIEF →"
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "You stopped the withdrawal scam."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "You identified the advance-fee demand, refused to send more money, and kept evidence. That prevents further simulated loss."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "• A trading screen can display fabricated gains."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "• Never pay a new fee to release supposed winnings."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "• Verify broker licensing via independent official sources."
+},
+{
+"scenario": "02",
+"level": "02",
+"original": "• Preserve evidence and report suspected fraud."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Welcome to Sterling Recovery Chambers. Your recovery specialist is expecting you. He says there is an urgent court release deadline."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "I can upload your passport and your one-time banking verification code to our secure portal for you. Our lawyer says this is routine."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "I checked the regulator and court registries using independently sourced addresses. This case number is not verified, and no authorized legal recovery firm is listed under that identity. Do not send the fee or OTP."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "This is an independent court information line. We cannot confirm the case number on the presented letter. A copied court seal is not proof of authenticity."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Speak with the receptionist and meet the recovery lawyer"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Examine the printed court notice and check the verification terminal"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Speak with the independent investigator"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Make three decisions: fee, identity/OTP, and reporting"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "bold 30px Arial"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "ADRIAN / LAWYER"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "The Recovery Counsel"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Saved on this browser. MySQL API integration is not yet enabled."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Browser storage unavailable."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Refused the unverified release fee"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Deferred payment without independent verification"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Simulated payment to false lawyer"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Protected ID and OTP"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Provided fictional identity scan only"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Provided fictional ID and OTP"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Saved evidence and reported through official channels"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Blocked contact without reporting"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Trusted lawyer despite conflicting evidence"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "RECOVERY SCAM RISK"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "ADVANCED / THIRD PERSON 3D"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "WASD / ARROWS WALK • SHIFT SPRINT • E INTERACT • DRAG TO ORBIT"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "SCENARIO 02 / LEVEL 03"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "LEGAL IMPERSONATION • ADVANCE-FEE FRAUD"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "After the fake trading platform blocks your withdrawal, a supposed law firm claims it can recover your money. Meet the people, inspect the evidence, and choose what to trust."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Fictional law office. No real court, account, payment or legal claim exists. The player is never asked for a real OTP or identity document."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "A second chance—or a second scam?"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "After losing access to a fraudulent trading platform, you receive an invitation to Sterling Recovery Chambers. Four people are inside the legal office. One claims to be an attorney. Another offers an independent verification."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Explore the office with WASD / Arrow keys, press E near people and objects, and compare their stories before making three consequential choices."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Red flag: An urgent deadline is not proof of a real court order."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Adrian Cole — Recovery Counsel"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "His suit, office, seal and business card look convincing. None independently proves his legal license or the existence of recovered funds."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Never provide banking verification codes, even to someone claiming to be your lawyer."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Printed court release notice"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Client funds allegedly recovered: $18,650"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Escrow clearance payment: $490 due today."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Fictional training document. Reference and seal are invented."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "The document includes a seal and case number, but neither has been independently validated."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Lawyer registration under supplied identity:"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Recovery fee demanded before withdrawal:"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Always contact a regulator or official court through an address you found independently."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "She advises preserving correspondence and contacting your financial institution through its official support line."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "DECISION 1 / 3 — THE RELEASE FEE (40 POINTS)"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Would you pay the $490?"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Adrian shows a supposedly urgent escrow invoice. He claims paying it today will release $18,650 in recovered funds."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Refuse the fee; request independently verified court and lawyer information"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Reject the advance-fee demand"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Delay payment, but promise to return after the next call"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Some caution; still under influence"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Simulate paying the $490 to secure the supposed refund"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "DECISION 2 / 3 — IDENTITY AND OTP (35 POINTS)"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Should the assistant get your documents?"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "The assistant asks for a passport scan and a one-time banking code. She says it will speed up the case."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Decline both requests and contact the bank through its official channel"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Protect identity and account access"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Provide only a fictional document scan, but refuse the OTP"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Identity exposure risk remains"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Simulate sending both ID and banking OTP"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "No actual OTP or document is collected"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "DECISION 3 / 3 — EVIDENCE AND REPORTING (25 POINTS)"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "What do you do next?"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "The court registry cannot verify the case. The attorney keeps calling and offers a limited-time discount on the fee."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Save evidence, report the firm to the authorities, and notify the bank"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Independent verification and reporting"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Block the callers without making a formal report"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Prevents further contact; less complete"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Ignore the warning signs and continue negotiating with the lawyer"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "SECURITY DEBRIEF / ADVANCED"
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "There were multiple social engineering pressure points: a forged legal identity, fake court documentation, an advance escrow fee, and a request for a banking OTP."
+},
+{
+"scenario": "02",
+"level": "03",
+"original": "Never pay a second party to “recover” money without independent checks. Protect OTPs. Use the bank's official contact channels. Save evidence and report suspected fraud."
+}
+]

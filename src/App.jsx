@@ -67,38 +67,66 @@ const carouselMissions = [
 ];
 
 function MissionCoverflow({ onFirstMission }) {
-  const [index,setIndex]=useState(0);
-  const [preview,setPreview]=useState(false);
-  const panel=useRef(null);
-  const next=(n)=>{setIndex(v=>(v+n+carouselMissions.length)%carouselMissions.length);setPreview(false)};
-  const current=carouselMissions[index];
-  const offsets=carouselMissions.map((_,i)=>{
-    let d=i-index;
-    if(d>2)d-=5;
-    if(d< -2)d+=5;
-    return d;
+  const [index, setIndex] = useState(0);
+  const [preview, setPreview] = useState(false);
+  const [investmentOpen, setInvestmentOpen] = useState(false);
+  const panel = useRef(null);
+  const next = (direction) => {
+    setIndex(value => (value + direction + carouselMissions.length) % carouselMissions.length);
+    setPreview(false);
+  };
+  const current = carouselMissions[index];
+  const chooseMission = (mission) => {
+    if (mission.no === '01') { onFirstMission(); return; }
+    if (mission.no === '02') { setInvestmentOpen(true); return; }
+    setPreview(true);
+  };
+  const offsets = carouselMissions.map((_, i) => {
+    let distance = i - index;
+    if (distance > 2) distance -= 5;
+    if (distance < -2) distance += 5;
+    return distance;
   });
   return <section id="mission-select" className="cf-section">
-    <div className="cf-heading"><span>✦ YOUR NEXT CHALLENGE</span><h2>SELECT YOUR <em>MISSION.</em></h2><p>Navigate the carousel. Five scenarios. One human firewall.</p></div>
-    <div className="cf-stage" ref={panel} tabIndex={0} aria-label="Mission carousel. Use left and right arrow keys." onKeyDown={e=>{if(e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();next(1)}if(e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();next(-1)}}}>
+    <div className="cf-heading"><span>YOUR NEXT CHALLENGE</span><h2>SELECT YOUR <em>MISSION.</em></h2><p>Navigate the carousel. Five scenarios. One human firewall.</p></div>
+    <div className="cf-stage" ref={panel} tabIndex={0} aria-label="Mission carousel. Use left and right arrow keys."
+      onKeyDown={e=>{if(e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();next(1)}if(e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();next(-1)}}}>
       <div className="cf-halo" />
-      {carouselMissions.map((m,i)=>{
-        const offset=offsets[i];
-        const focused=offset===0;
-        return <button key={m.no} type="button" aria-label={`${m.name}${focused?' selected':''}`} aria-current={focused?'true':undefined} className={`cf-card ${focused?'cf-active':''}`} style={{'--shift':offset,'--depth':Math.abs(offset),'--accent':m.color,zIndex:10-Math.abs(offset),opacity:Math.abs(offset)>1?.52:1}} onClick={()=>focused?(m.live?onFirstMission():setPreview(true)):(setIndex(i),setPreview(false))}>
-          <span className="cf-card-top">OPERATION {m.no} <span>{m.live?'● FIRST MISSION':'◈ UPCOMING'}</span></span>
-          <span className="cf-symbol">{m.icon}</span>
-          <span className="cf-category">{m.category}</span>
-          <strong>{m.name}</strong>
-          <small>{m.subtitle}</small>
-          <span className="cf-card-foot">{m.live?'EXPLORE LEVELS':'COMING SOON'} <span>↗</span></span>
-        </button>
+      {carouselMissions.map((mission, i) => {
+        const offset = offsets[i];
+        const focused = offset === 0;
+        const ready = mission.no === '01' || mission.no === '02';
+        return <button key={mission.no} type="button" aria-label={`${mission.name}${focused?' selected':''}`}
+          aria-current={focused?'true':undefined} className={`cf-card ${focused?'cf-active':''}`}
+          style={{'--shift':offset,'--depth':Math.abs(offset),'--accent':mission.color,zIndex:10-Math.abs(offset),opacity:Math.abs(offset)>1?.52:1}}
+          onClick={()=>focused?chooseMission(mission):(setIndex(i),setPreview(false))}>
+          <span className="cf-card-top">OPERATION {mission.no} <span>{ready?'AVAILABLE':'UPCOMING'}</span></span>
+          <span className="cf-symbol">{mission.icon}</span>
+          <span className="cf-category">{mission.category}</span>
+          <strong>{mission.name}</strong>
+          <small>{mission.subtitle}</small>
+          <span className="cf-card-foot">{ready?'EXPLORE LEVELS':'COMING SOON'} <span>OPEN</span></span>
+        </button>;
       })}
     </div>
-    <div className="cf-controls"><button type="button" aria-label="Previous mission" onClick={()=>next(-1)}>←</button><div className="cf-progress">{carouselMissions.map((m,i)=><button type="button" aria-label={`Select mission ${i+1}`} key={m.no} className={i===index?'active':''} onClick={()=>{setIndex(i);setPreview(false)}}/>)}</div><button type="button" aria-label="Next mission" onClick={()=>next(1)}>→</button></div>
-    <div className="cf-details"><div><span>0{index+1} / 05 — {current.category}</span><h3>{current.name}</h3><p>{current.description}</p></div><button type="button" onClick={()=>current.live?onFirstMission():setPreview(true)}>{current.live?'OPEN MISSION':'MISSION PREVIEW'} <span>↗</span></button></div>
-    {preview&&<p className="cf-notice">{current.name} is planned for a future build. Voice Cloning is the first scenario under development.</p>}
-    <p className="cf-hint">USE THE ARROWS OR CLICK A SIDE CARD TO NAVIGATE · CLICK THE CENTER CARD TO EXPLORE</p>
+    <div className="cf-controls"><button type="button" aria-label="Previous mission" onClick={()=>next(-1)}>PREV</button><div className="cf-progress">{carouselMissions.map((mission,i)=><button type="button" aria-label={`Select mission ${i+1}`} key={mission.no} className={i===index?'active':''} onClick={()=>{setIndex(i);setPreview(false)}}/>)}</div><button type="button" aria-label="Next mission" onClick={()=>next(1)}>NEXT</button></div>
+    <div className="cf-details"><div><span>0{index+1} / 05 - {current.category}</span><h3>{current.name}</h3><p>{current.description}</p></div><button type="button" onClick={()=>chooseMission(current)}>{current.no==='01'||current.no==='02'?'EXPLORE LEVELS':'MISSION PREVIEW'} <span>OPEN</span></button></div>
+    {preview&&<p className="cf-notice">{current.name} is planned for a future build.</p>}
+    <p className="cf-hint">USE THE ARROWS OR CLICK A SIDE CARD TO NAVIGATE - CLICK THE CENTER CARD TO EXPLORE</p>
+    {investmentOpen&&<div className="modal-overlay" onMouseDown={event=>{if(event.target===event.currentTarget)setInvestmentOpen(false)}}>
+      <div className="modal" role="dialog" aria-modal="true" aria-label="Fake Investment level selection">
+        <div className="modal-header"><div><span>SCENARIO 02 / LEVEL SELECT</span><h2>FAKE <em>INVESTMENT.</em></h2><p>CHOOSE YOUR DIFFICULTY</p></div><button type="button" aria-label="Close" onClick={()=>setInvestmentOpen(false)}><X size={22}/></button></div>
+        <div className="level-list">
+          <button type="button" className="level" onClick={()=>window.location.assign('/investment1.html')}>
+            <span className="number">01</span><small>FOUNDATION</small><h3>THE INVESTMENT OFFER</h3><p>Investigate a suspicious investment pitch and verify its claims before deciding.</p><div className="level-foot">PLAY LEVEL 01 <ArrowRight size={16}/></div>
+          </button>
+          <button type="button" className="level" onClick={()=>window.location.assign('/investment2.html')}>
+            <span className="number">02</span><small>INTERMEDIATE</small><h3>THE WITHDRAWAL TRAP</h3><p>Investigate a fake trading dashboard, withdrawal fees and adviser pressure. Make three security decisions.</p><div className="level-foot">PLAY LEVEL 02 <ArrowRight size={16}/></div>
+          </button>
+          <button type="button" className="level" onClick={()=>window.location.assign("/investment3.html")}><span className="number">03</span><small>ADVANCED</small><h3>THE RECOVERY COUNSEL</h3><p>Meet the fake lawyer, verify the court notice, resist escrow demands and protect your banking OTP.</p><div className="level-foot">PLAY LEVEL 03</div></button>
+        </div>
+      </div>
+    </div>}
   </section>;
 }
 
@@ -123,7 +151,7 @@ export default function App(){
   return <div className="site"><header className="navbar"><button className="brand" onClick={()=>scroll('home')}><span className="brand-badge"><Shield size={25}/></span><span>THE HUMAN <b>FIREWALL</b><small>THE INTERACTIVE EXPERIENCE</small></span></button><nav className={menu?'navlinks show':'navlinks'}><button onClick={()=>scroll('home')}>HOME</button><button onClick={()=>scroll('experience')}>THE WORLD</button><button onClick={()=>scroll('missions')}>MISSIONS</button><button onClick={()=>scroll('about')}>ABOUT</button></nav><div className="navright"><span className="build">âœ¦ GP II // BUILD 001</span><button className="navstart" onClick={()=>setModal(true)}><Gamepad2 size={17}/> ENTER THE GAME</button><button className="hamb" onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</button></div></header>
   <main><section id="home" className="hero"><div className="hero-cloud one"/><div className="hero-cloud two"/><div className="hero-content"><div className="pretitle"><span>âœ¦</span> YOUR MIND IS THE FINAL LINE OF DEFENSE</div><div className="eyebrow">WELCOME TO THE SIMULATION</div><h1>THE HUMAN <em>FIREWALL<span>.</span></em></h1><p className="lead">THEY CAN FAKE A VOICE. THEY CAN STEAL A FACE.<br/><strong>CAN THEY FOOL YOU?</strong></p><p className="desc">Enter a world of deception, critical choices, and real cyber threats. Learn to outsmart social engineers through interactive missions.</p><div className="actions"><button className="primary" onClick={()=>setModal(true)}><Play size={19} fill="currentColor"/> START YOUR JOURNEY <ArrowRight size={18}/></button><button className="outline" onClick={()=>scroll('experience')}><Gamepad2 size={19}/> VIEW GAME WORLD</button></div><div className="stats"><div><b>05</b><small>MISSIONS</small></div><div><b>15</b><small>PLANNED LEVELS</small></div><div><b>3D</b><small>FUTURE GAMEPLAY</small></div></div></div><div className="hero-art"><div className="orbit one"/><div className="orbit two"/><div className="hero-shield"><Shield size={150} strokeWidth={1.1}/><span>HF</span></div><div className="float-ui top"><ScanFace size={19}/> IDENTITY UNKNOWN</div><div className="float-ui bottom"><ShieldCheck size={19}/> THINK. VERIFY. DEFEND.</div></div><div className="scroll-text">SCROLL TO EXPLORE â†“</div></section>
   <div className="cf-voice-bar"><span className="cf-voice-label">◉ CINEMATIC INTRODUCTION</span><span className="cf-voice-script">“WELCOME TO THE HUMAN FIREWALL”</span><button type="button" onClick={voiceState==='playing'?()=>{window.speechSynthesis.cancel();setVoiceState('idle')}:speakWelcome}>{voiceState==='playing'?'◼ STOP VOICE':voiceState==='unsupported'?'VOICE UNAVAILABLE':'▶ PLAY WELCOME VOICE'}</button></div>
-  <MissionCoverflow onFirstMission={()=>setModal(true)}/>
+  <div style={{display:"flex",justifyContent:"center",gap:"12px",flexWrap:"wrap",padding:"18px"}}><a style={{color:"#ffd5a1",fontWeight:800}} href="/investment1.html">SCENARIO 02  -  LEVEL 01</a><a style={{color:"#99efd6",fontWeight:800}} href="/investment2.html">SCENARIO 02  -  LEVEL 02  -  WITHDRAWAL TRAP</a></div><MissionCoverflow onFirstMission={()=>setModal(true)}/>
   <div className="marquee"><div>{Array.from({length:4},(_,i)=><span key={i}>âœ¦ THINK BEFORE YOU TRUST &nbsp; âœ¦ VERIFY EVERY SIGNAL &nbsp; âœ¦ THE HUMAN FIREWALL &nbsp;</span>)}</div></div>
   <section id="experience" className="section experience"><div className="section-title"><div><span className="section-kicker">01 / THE EXPERIENCE</span><h2>STEP INTO <em>THE GAME.</em></h2><p>Move the character through a living cyberpunk training world. This is an interactive visual preview of the game environment.</p></div><strong>WORLD PREVIEW<br/>ALPHA BUILD</strong></div><World/><div className="under-world"><span><Zap size={16}/> LIVE ANIMATED SCENE</span><span><Gamepad2 size={16}/> MOVE WITH WASD OR ARROW KEYS</span><span><Shield size={16}/> SCENARIO GAMEPLAY COMING NEXT</span></div></section>
   <section id="missions" className="section missions"><div className="section-title"><div><span className="section-kicker">02 / CHOOSE YOUR MISSION</span><h2>EVERY DECISION <em>MATTERS.</em></h2><p>Five social engineering scenarios, three difficulty levels each. Your first challenge begins with one familiar voice.</p></div><strong>MISSION SELECT<br/>01 / 05</strong></div><div className="featured"><div className="featured-text"><div className="featured-top"><span>âœ¦ FEATURED MISSION</span><span className="in-dev">IN DEVELOPMENT</span></div><div className="featured-icon"><Headphones size={46}/><div className="tiny-bars">â–‚ â–… â–‡ â–ƒ â–†</div></div><span className="serial">MISSION 001 <i>/ AI IMPERSONATION</i></span><h3>VOICE<br/><em>CLONING.</em></h3><h4>THE FAKE MANAGER CALL</h4><p>Your manager calls. The voice sounds real. The request is urgent. But can you trust what you hear? Learn to identify the danger of AI-generated impersonation.</p><div className="chips"><span><Radio size={14}/> AI VOICE</span><span><Crosshair size={14}/> DECISION-BASED</span><span><Zap size={14}/> 3 LEVELS</span></div><button className="primary" onClick={()=>setModal(true)}>EXPLORE MISSION <ArrowRight size={18}/></button></div><div className="featured-art"><div className="ring a"/><div className="ring b"/><div className="graphic-head"><Headphones size={117} strokeWidth={1.2}/></div><div className="waveform">{Array.from({length:31},(_,i)=><i key={i} style={{height:`${12+Math.abs(Math.sin(i*1.62))*80}px`,animationDelay:`${i*.045}s`}}/>)}</div><div className="featured-art-top">â— VOICE PATTERN / UNVERIFIED</div><div className="featured-art-bottom">WHAT IF THE VOICE YOU TRUST ISN'T REAL?</div></div></div><div className="upcoming-head"><span>UPCOMING MISSIONS</span><small>PLANNED DEVELOPMENT ROADMAP</small></div><div className="upcoming">{missions.map(m=><div className="mission" key={m.n}><div className="mission-top"><span>MISSION {m.n}</span><LockKeyhole size={18}/></div><span className="mission-art">{m.icon}</span><small>{m.kind}</small><h4>{m.name}</h4><div className="mission-footer">COMING SOON <ArrowUpRight size={15}/></div></div>)}</div></section>

@@ -4,6 +4,7 @@ const crypto=require('node:crypto');
 const path=require('node:path');
 const fs=require('node:fs');
 const {DatabaseSync}=require('node:sqlite');
+const hfContentApi=require('./hf-content-api.cjs');
 const PORT=3107;
 const root=path.resolve(__dirname,'..');
 const dataDir=path.join(root,'data');fs.mkdirSync(dataDir,{recursive:true});
@@ -30,6 +31,7 @@ const server=http.createServer(async(req,res)=>{
  if(req.method==='OPTIONS'){res.writeHead(204,{'Access-Control-Allow-Methods':'GET,POST,OPTIONS','Access-Control-Allow-Headers':'Content-Type'});return res.end()}
  try{
  const url=new URL(req.url,'http://localhost');const p=url.pathname;
+ if(p==='/api/content/public'||p.startsWith('/api/admin/content'))return await hfContentApi(req,res,p,{respond,body,auth});
  if(p==='/api/health'&&req.method==='GET')return respond(res,200,{ok:true,service:'Human Firewall API'});
  if(p==='/api/login'&&req.method==='POST'){
  const b=await body(req);const u=db.prepare('SELECT * FROM users WHERE username=?').get(String(b.username||'').trim());
@@ -57,7 +59,14 @@ const server=http.createServer(async(req,res)=>{
  if(p==='/api/attempts/finish'&&req.method==='POST'){
  const b=await body(req),id=Number(b.attemptId),outcome=String(b.outcome||'');
  const row=db.prepare('SELECT * FROM attempts WHERE id=? AND user_id=?').get(id,u.id);if(!row||row.status!=='in_progress')return respond(res,404,{error:'Active attempt not found'});
- if(row.scenario!=='01')return respond(res,400,{error:'Invalid scenario'});
+ if(row.scenario==='02'&&row.level==='01'){
+    const investmentScores={verify:100,reject:80,open:40,deposit:0};
+    if(!Object.prototype.hasOwnProperty.call(investmentScores,outcome))return respond(res,400,{error:'Invalid investment outcome'});
+    const points=investmentScores[outcome];
+    db.prepare('UPDATE attempts SET status=?,score=?,finished_at=CURRENT_TIMESTAMP WHERE id=?').run('completed',points,id);
+    return respond(res,200,{ok:true,score:points});
+  }
+  if(row.scenario!=='01')return respond(res,400,{error:'Invalid scenario'});
  const allowedOutcomes={'01':['success','failure','abandoned'],'02':['perfect','safe','partial','breach','abandoned'],'03':['perfect','partial','breach','abandoned']};if(!(allowedOutcomes[row.level]||[]).includes(outcome))return respond(res,400,{error:'Invalid outcome for level'});
  const scoreTables={'01':{success:100,failure:0},'02':{perfect:100,safe:80,partial:45,breach:0},'03':{perfect:100,partial:70,breach:0}};const score=outcome==='abandoned'?null:scoreTables[row.level]?.[outcome];if(outcome!=='abandoned'&&score===undefined)return respond(res,400,{error:'Unrecognized score'});
  db.prepare('UPDATE attempts SET status=?,score=?,finished_at=CURRENT_TIMESTAMP WHERE id=?').run(outcome==='abandoned'?'abandoned':'completed',score,id);
